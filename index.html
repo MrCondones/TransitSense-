@@ -1,0 +1,52 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MetroPulse NYC | Commuter Intelligence</title>
+    
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://api.mapbox.com/mapbox-gl-js/v2.15.0/mapbox-gl.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">METROPULSE <span>NYC</span></div>
+        <nav class="middle-nav">
+            <button class="nav-item active" id="nav-home"><i class="fas fa-home"></i> <span>Home</span></button>
+            <button class="nav-item" id="nav-map"><i class="fas fa-map-marked-alt"></i> <span>Metro Map</span></button>
+            <button class="nav-item" id="nav-wallet"><i class="fas fa-wallet"></i> <span>Wallet</span></button>
+        </nav>
+        <nav class="header-nav">
+            <button id="settings-btn" class="icon-btn"><i class="fas fa-cog"></i></button>
+            <button id="safety-alert" class="btn-alert">Report Incident</button>
+        </nav>
+    </header>
+
+
+    <main class="container">
+        <section class="ai-prediction">
+            <h3><span class="ai-icon">✦</span> AI Prediction</h3>
+            <p id="prediction-text">Analyzing system patterns...</p>
+        </section>
+
+
+        <div id="map"></div>
+
+
+        <section class="search-area">
+            <input type="text" id="route-search" placeholder="Enter Train Line (e.g., L, 4, Q)...">
+        </section>
+
+
+        <section class="status-board" id="status-board"></section>
+        <div id="stores-list"></div>
+    </main>
+
+
+    <script src="https://api.mapbox.com/mapbox-gl-js/v2.15.0/mapbox-gl.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
